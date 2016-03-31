@@ -11,7 +11,7 @@ Anyway, here is a first description of how to use the TackandLay_pi Plugin.
 
 **Windows Installation and Use**
 
-Download the plugin from the Opencpn.org download website (or Opencpn Beta File Thingie https://tgp-architects.com/files/ rguser rgpass First check the SHA258 for the file to be sure it is orginal. Also while you are on OpenCPN Beta File Thingie look under "Home/Polar Files/Polars" and download one or two polars for your use with the TackandLay_pi plugin. Also download the file Hartmut-Netherlands-Leg1.txt and Hartmut-Netherlands-Leg2.txt from the Nmea directory. Save these files to a directory you can access from Opencpn.
+Download the plugin from the Opencpn.org download website (or Opencpn Beta File Thingie [OpenCPN Beta File Thingie](https://tgp-architects.com/files/) rguser rgpass First check the SHA258 for the file to be sure it is orginal. Also while you are on OpenCPN Beta File Thingie look under "Home/Polar Files/Polars" and download one or two polars for your use with the TackandLay_pi plugin. Also download the file Hartmut-Netherlands-Leg1.txt and Hartmut-Netherlands-Leg2.txt from the Nmea directory. Save these files to a directory you can access from Opencpn.
 
 Then execute the tackandlay_pi.exe file and install into Opencpn4.2.0 or 4.2.1. Be sure that tackandlay_pi.dll landed in the proper opencpn/plugins folder (check the folder).
 
@@ -25,7 +25,7 @@ Next "Set Race Mark" by hovering the mouse in an appropriate location, Right Cli
 (See the 3rd screenshot for the popup menu). This Race mark can be reset in a different location using the same Right-Click selection.
 
 ===
-Notes: I have not figured out what data the plugin is using or what formulas, to create the laylines. On this machine the laylines seem to be closer together, however the wind always seems to be downwind with the nmea files I am using and I am not at all sure the laylines are acting correctly yet. However these are just improvements in the math that may be needed. For some reason on the other machine I was getting laylines that made more sense to me.
+**Notes:** I have not figured out what data the plugin is using or what formulas, to create the laylines. On this machine the laylines seem to be closer together, however the wind always seems to be downwind with the nmea files I am using and I am not at all sure the laylines are acting correctly yet. However these are just improvements in the math that may be needed. For some reason on the other machine I was getting laylines that made more sense to me.
 
 We also need to determine which data is being used. GPS or Speedo and Heading, True or Apparent Wind, etc. and exactly what the math should be.
 
